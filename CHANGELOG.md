@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.21](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.20...app-v0.20.21) (2026-12-06)
+
+
+### Bug Fixes
+
+* **deps:** update module modernc.org/sqlite to v1.64.0 ([#284](https://github.com/dackota/change-tracking-dashboard/issues/284)) ([c9c4a4a](https://github.com/dackota/change-tracking-dashboard/commit/c9c4a4a331aac13ace9b54edde6b34464545a4e2))
+
 ## [0.20.20](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.19...app-v0.20.20) (2026-11-27)
 
 
