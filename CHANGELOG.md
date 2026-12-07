@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.22](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.21...app-v0.20.22) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/go-git/go-git/v5 to v5.19.4 ([#286](https://github.com/dackota/change-tracking-dashboard/issues/286)) ([a9474bf](https://github.com/dackota/change-tracking-dashboard/commit/a9474bfd7dffcf3ecf08f99898d9fed5257c8629))
+
 ## [0.20.21](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.20...app-v0.20.21) (2026-12-06)
 
 
