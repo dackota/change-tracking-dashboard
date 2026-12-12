@@ -9,7 +9,7 @@
 # Base pinned by digest (the multi-arch index digest, so buildx still resolves
 # the builder's own arch) for reproducibility + supply-chain integrity; bump
 # the digest + tag comment via Dependabot/Renovate to pick up Go patch releases.
-FROM --platform=$BUILDPLATFORM golang:1.26.6-alpine@sha256:3889b425f035be855a72fb4755265311293b6d414521f0a519d819df32222d83 AS builder
+FROM --platform=$BUILDPLATFORM golang:1.27.4-alpine@sha256:70bd7ddea8b6cbe5d6943cde279d6b67feb10cc924fb9100d1d8757c1575b280 AS builder
 
 WORKDIR /build
 
