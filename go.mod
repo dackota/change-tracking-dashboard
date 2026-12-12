@@ -19,7 +19,7 @@ require (
 	go.opentelemetry.io/otel/trace v1.47.0
 	go.yaml.in/yaml/v3 v3.0.6
 	golang.org/x/sync v0.25.0
-	helm.sh/helm/v4 v4.3.2
+	helm.sh/helm/v4 v4.3.3
 	modernc.org/sqlite v1.64.0
 )
 
