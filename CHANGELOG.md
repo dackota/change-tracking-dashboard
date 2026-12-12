@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.24](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.23...app-v0.20.24) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update module helm.sh/helm/v4 to v4.3.3 ([#289](https://github.com/dackota/change-tracking-dashboard/issues/289)) ([18d2d88](https://github.com/dackota/change-tracking-dashboard/commit/18d2d88468b6c7e13568146e56e776641c26e58c))
+
 ## [0.20.23](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.22...app-v0.20.23) (2026-12-12)
 
 
