@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.26](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.25...app-v0.20.26) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/itchyny/gojq to v0.12.21 ([#297](https://github.com/dackota/change-tracking-dashboard/issues/297)) ([be84e3e](https://github.com/dackota/change-tracking-dashboard/commit/be84e3e512135b10c65ec03d8fe126efa1e8a395))
+
 ## [0.20.25](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.24...app-v0.20.25) (2026-12-22)
 
 
