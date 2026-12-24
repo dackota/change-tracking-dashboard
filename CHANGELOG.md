@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.20.27](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.26...app-v0.20.27) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/hashicorp/hcl/v2 to v2.26.0 ([#300](https://github.com/dackota/change-tracking-dashboard/issues/300)) ([f14d082](https://github.com/dackota/change-tracking-dashboard/commit/f14d0825409f1bbe7decaa0a62e229d79769675e))
+* **deps:** update module github.com/zclconf/go-cty to v1.20.1 ([#298](https://github.com/dackota/change-tracking-dashboard/issues/298)) ([b90bd83](https://github.com/dackota/change-tracking-dashboard/commit/b90bd83949cbc7bbd7fb5cfef3ca8247cf9044f7))
+
 ## [0.20.26](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.25...app-v0.20.26) (2026-12-23)
 
 
