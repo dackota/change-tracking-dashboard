@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.20.28](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.27...app-v0.20.28) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update golang docker tag to v1.27.5 ([#307](https://github.com/dackota/change-tracking-dashboard/issues/307)) ([afb816c](https://github.com/dackota/change-tracking-dashboard/commit/afb816cce31985431c2435edde3f2f7ba21ab9bc))
+
 ## [0.20.27](https://github.com/dackota/change-tracking-dashboard/compare/app-v0.20.26...app-v0.20.27) (2026-12-24)
 
 
